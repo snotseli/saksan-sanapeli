@@ -1,0 +1,28 @@
+einziehen;muuttaa;in ein neues Haus einziehen
+aufräumen;siivota;den Keller aufräumen
+der Müll;roskat;Könnt ihr bitte den Müll rausbringen?
+das Verhalten;käyttäytyminen;Ich muss noch mal mit meinem Nachbarn sprechen. Ich finde sein Verhalten nicht gut.
+beschweren;valittaa;Du musst dich direkt bei deinem Vermieter beschweren, sonst ändert sich nie was.
+unordentlich;huolimaton;Wir möchten uns nicht immer mit unserem Mitbewohner streiten, aber er ist so unordentlich.
+bedanken;kiittää;Er muss sich noch bei seiner Nachbarin bedanken. Sie hat seine Blumen gegossen, als er im Urlaub war.
+die Haustür;ulko-ovi;Man muss die Haustür morgens immer abschließen.
+fehlen;puuttua;Zu Frau Fromme kann Yara gehen, wenn Yara mal ein Lebensmittel fehlt, wie zun Beispiel Eier, Mehl oder Zucker.
+gegenüber;vastapäätä;Die Familie im Haus gegenüber.
+sprechen;puhua;Ich muss mit Ihnen sprechen, Frau González.
+streiten;riidellä;Herr Murz sucht Streit, aber ich will nicht mit ihm streiten.
+aufhören;loppua;Ich möchte, dass er mit dem Streit aufhört.
+anfangen;aloittaa;Am Montag fange ich mit der Arbeit an.
+helfen;auttaa;Nico, kannst du mir bei der Arbeit im Laden helfen?
+beschweren;valittaa;Ich habe mich bei ihm über meinen Nachbarn beschwert.
+bedanken;kiittää;Ich möchte mich bei Ihnen für Ihre Hilfe bedanken.
+die Betreuung;hoito;Viele Eltern gehen arbeiten und brauchen deshalb eine Betreuung für ihr Kind.
+der Unterricht;opetus;Diese Schulen bieten eine längere Betreuung nach dem Unterricht an.
+anbieten;tarjota;die Volkshochschule bietet Sprachkurse an
+verlieren;kadottaa;Du darfst jetzt nicht die Nerven verlieren.
+erzählen;kertoa;Er darf das nicht erzählen!
+mancher;moni/usea;so manches Mal/monta kertaa
+ausziehen;muuttaa pois;Außerdem ziehen junge Leute heute schneller zu Hause aus als früher und sie ziehen auch öfter um.
+umziehen;muuttaa;von Berlin nach Köln umziehen.
+wahren;säilyttää;ein Geheimnis wahren/säilyttää salaisuus
+wiegen;punnita;die Äpfel mit der Waage wiegen.
+der Fluss;joki;Wir wohnen im Ferienhaus am Fluss.
