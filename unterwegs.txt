@@ -1,0 +1,23 @@
+einfach;yksinkertainen;Also bitte lass uns einfach gehen.
+ausfallen;peruuntua;Zuerst wollte ich fliegen, aber der Flug ist ausgefallen.
+das Angebot;tarjous;ein Angebot akzeptieren
+fern;etäinen;in ferne Länder reisen
+das Ergebnis;tulos;zu einem guten Ergebnis führen
+das Geschäft;kauppa/liiketoiminta;dunkle Geschäfte treiben
+kriegen;saada;er kriegt 15 Euro für die Stunde
+der Aufzug;hissi;den Aufzug benutzen
+der Ausweis;der Ausweis;Dann benötige ich noch Ihren Ausweis oder Reisepass.
+erholsame;rentouttava;Verbringen Sie einige erholsame Tage im Wellnesshotel 'Harmonia'!
+die Etage;kerros;Ihr Zimmer ist in der vierten Etage
+bereiten;valmistaa;Sie hilft auch im Hotelrestaurant oder bereitet manchmal die Gästezimmer vor.
+schneiden;Brot in Scheiben schneiden.;Brot in Scheiben schneiden
+das Treppenhaus;portaikko;Gehen Sie am Treppenhaus vorbei.
+die Rezeption;vastaanotto;Gehen Sie an der Rezeption vorbei. / Menkää vastaanoton ohitse.
+die Eingangshalle;aula;Gehen Sie aus der Eingangshalle.
+abbiegen;kääntyä;Biegen Sie bitte nach links ab.
+angenehm;miellyttävä;angenehme Reise!der Ausflug;huvimatka/vaellus;einen Ausflug in die Berge machen
+umsteigen;vaihtaa;vom Zug in einen Bus umsteigen
+abfahren;lähteä;Dieser Zug fährt am 5. November um 8:30 Uhr ab und Sie kommen um 10:45 Uhr in Bingen am Rhein an.
+die Verbindung;yhdistyminen/yhteys;Haben Sie auch eine direkte Verbindung?
+der Regenschrim;sateenvarjo;Ja, nimm einen Regenschrim mit. Vielleicht regnet es.
+die Ankunft;saapuminen;Die Ankuft is um 10:48 Uhr.
