@@ -21,3 +21,6 @@ abfahren;lähteä;Dieser Zug fährt am 5. November um 8:30 Uhr ab und Sie kommen
 die Verbindung;yhdistyminen/yhteys;Haben Sie auch eine direkte Verbindung?
 der Regenschrim;sateenvarjo;Ja, nimm einen Regenschrim mit. Vielleicht regnet es.
 die Ankunft;saapuminen;Die Ankuft is um 10:48 Uhr.
+unterhalten;jutella;Sie unterhalten sich immer nur über Fußball...
+entscheiden;tehdä päätös;Hmm, muss ich mich jetzt entscheiden?
+verabreden;sopia tapaaminen;ich bin leider schon verabredet
