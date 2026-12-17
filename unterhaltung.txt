@@ -1,0 +1,24 @@
+die Zustimmung;hyväksyntä/suostumus;der Vorschlag fand allgemeine Zustimmung / ehdotus saavutti yleistä hyväksyntää
+versprechen;luvata;versprich mir, dass du vorsichtig fährst
+beibringen;opettaa;Lisa will ihnen ein Weihnachslied beibringen
+vertrauen;luottaa;Yara gibt Max und Tarek ihre Schlüssel. Sie vertraut ihnen
+lügen;valehdella;er lügt, wenn er den Mund auftut
+das Mitglied;jäsen;ein aktives Mitglied eines Vereins
+der Verein;yhdistys/seura;Alle aus der Familie waren Mitglied in mindestens zwei Vereinen und haben viel Zeit im Vereinsheim verbracht.
+erinnern;muistaa;Niemand erinnert sich, wer den Verein gegründet hat.
+fangen;pyydystää/saalistaa;Fische fangen
+überlegen;miettiä/pohtia;ich werde es mir genau überlegen
+erinnern;muistaa;wenn ich mich recht erinnere
+sorgen;olla huolissaan;Sie mach sich Sorgen, weil du ganz allein in Deutschland bist.
+der Mantel;takki;Ich ziehe mir den Mantel an.
+leisten;olla varaa (sich etwas...);Ich kann mir kein Auto leisten.
+schaffen;onnistua;Ich kann mir nicht vorstellen, dass du es ohne Hilfe schaffen kannst.
+schlimm;paha/vakava/huono;Sebastian findet das nicht schlimm. Es ist ihm egal.
+wieder;taas/jälleen;Jemand ist wieder gesund
+ehrenamtlich;vapaaehtois-;sie ist ehrenamtlich beim Roten Kreuz tätig
+die Einrichtung;laitos/järjestelmä;die Stadtbibliothek ist eine öffentliche Einrichtung
+vertrauen;luottaa;Lisa vertraut ihren Freunden
+wehtun;koskea/särkeä;Lisa hat zu viel geputzt und jetzt tut ihr der Rücken weh
+empfehlen;suositella;Ich empfehle dir gerne ein gutes Putzmittel
+versprechen;luvata;Ich verspreche dir, dass ich dir beim Putzen helfe
+übernehmen;hoitaa/huolehtia;ich übernehme es, die Theaterkarten zu bersorgen (minä huolehdin teatterilippujen hankkimisen)
